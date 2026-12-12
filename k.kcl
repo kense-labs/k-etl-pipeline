@@ -1,0 +1,10 @@
+package {
+    name = "etl_pipeline"
+    version = "0.1.0"
+    license = "MIT"
+}
+dependencies {}
+dev_dependencies {}
+build { entry = "etl_pipeline.k" output = "build" }
+test { directory = "tests" }
+verification { directory = "verification" }
